@@ -99,7 +99,7 @@
   --hairline: oklch(0.9842 0.0034 247.86 / 16%);
   /* The sun that comes in once the glass is clean. Closing section only. */
   --sun: oklch(0.875 0.171 92);
-  --background: oklch(0.9842 0.0034 247.86);
+  --background: oklch(0.93 0.035 160);
   --foreground: oklch(0.1597 0.0276 262.5);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
