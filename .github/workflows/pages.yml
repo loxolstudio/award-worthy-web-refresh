@@ -29,7 +29,7 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run build
         env:
-          VITE_BASE_PATH: /award-worthy-web-refresh/
+          VITE_BASE_PATH: /jmh/
       - run: bun run copy:assets
       - uses: actions/upload-pages-artifact@v3
         with:
