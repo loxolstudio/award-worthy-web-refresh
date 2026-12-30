@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+- Keep this as a single TanStack homepage composed from focused site sections; load the desktop React Three Fiber scenes lazily and only while they are near view. Why: preserve the scroll-led story without front-loading heavy 3D work on phones.

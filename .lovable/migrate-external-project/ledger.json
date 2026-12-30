@@ -1,0 +1,20 @@
+{
+  "source": "github",
+  "source_url": "https://github.com/loxolstudio/jmh",
+  "capabilities": [
+    {"capability":"code","source":"github","outcome":"migrate","status":"in_progress","next_action":"Bring the single-page TanStack site into the new Lovable app and refine the desktop layout and scroll-aware header."},
+    {"capability":"schema","source":"github","outcome":"not_present","status":"verified","next_action":"None; no application database or schema was found."},
+    {"capability":"records","source":"github","outcome":"not_present","status":"verified","next_action":"None; the site has no stored application records."},
+    {"capability":"auth identities","source":"github","outcome":"not_present","status":"verified","next_action":"None; no sign-in flow was found."},
+    {"capability":"authorization","source":"github","outcome":"not_present","status":"verified","next_action":"None; no protected data paths were found."},
+    {"capability":"uploaded file bytes","source":"legacy Lovable CDN asset pointers","outcome":"migrate","status":"pending","next_action":"Copy the 11 referenced image and video files into this project's Lovable asset storage."},
+    {"capability":"external providers","source":"github","outcome":"preserve","status":"pending","next_action":"Retain WhatsApp, Facebook, email and Google Fonts links; verify the homepage uses no other external provider."},
+    {"capability":"public endpoints","source":"GitHub TanStack server entry","outcome":"preserve","status":"pending","next_action":"Keep server-side rendering and verify the homepage request."},
+    {"capability":"callbacks","source":"github","outcome":"not_present","status":"verified","next_action":"None; no OAuth or external callbacks were found."},
+    {"capability":"webhooks","source":"github","outcome":"not_present","status":"verified","next_action":"None; no webhooks were found."},
+    {"capability":"schedules","source":"github","outcome":"not_present","status":"verified","next_action":"None; no scheduled work was found."},
+    {"capability":"secrets","source":"github","outcome":"not_present","status":"verified","next_action":"None; no secret values or required secret variables were found."},
+    {"capability":"cutover","source":"existing published site","outcome":"not_performed","status":"pending","next_action":"Keep the new preview separate; publishing or changing a custom domain was not requested."},
+    {"capability":"verification","source":"new Lovable preview","outcome":"pending","status":"pending","next_action":"Check the build, existing tests, and desktop/mobile header and quote interactions."}
+  ]
+}
