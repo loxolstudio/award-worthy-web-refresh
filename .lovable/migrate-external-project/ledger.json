@@ -2,19 +2,103 @@
   "source": "github",
   "source_url": "https://github.com/loxolstudio/jmh",
   "capabilities": [
-    {"capability":"code","source":"github","outcome":"migrate","status":"in_progress","next_action":"Bring the single-page TanStack site into the new Lovable app and refine the desktop layout and scroll-aware header."},
-    {"capability":"schema","source":"github","outcome":"not_present","status":"verified","next_action":"None; no application database or schema was found."},
-    {"capability":"records","source":"github","outcome":"not_present","status":"verified","next_action":"None; the site has no stored application records."},
-    {"capability":"auth identities","source":"github","outcome":"not_present","status":"verified","next_action":"None; no sign-in flow was found."},
-    {"capability":"authorization","source":"github","outcome":"not_present","status":"verified","next_action":"None; no protected data paths were found."},
-    {"capability":"uploaded file bytes","source":"legacy Lovable CDN asset pointers","outcome":"migrate","status":"pending","next_action":"Copy the 11 referenced image and video files into this project's Lovable asset storage."},
-    {"capability":"external providers","source":"github","outcome":"preserve","status":"pending","next_action":"Retain WhatsApp, Facebook, email and Google Fonts links; verify the homepage uses no other external provider."},
-    {"capability":"public endpoints","source":"GitHub TanStack server entry","outcome":"preserve","status":"pending","next_action":"Keep server-side rendering and verify the homepage request."},
-    {"capability":"callbacks","source":"github","outcome":"not_present","status":"verified","next_action":"None; no OAuth or external callbacks were found."},
-    {"capability":"webhooks","source":"github","outcome":"not_present","status":"verified","next_action":"None; no webhooks were found."},
-    {"capability":"schedules","source":"github","outcome":"not_present","status":"verified","next_action":"None; no scheduled work was found."},
-    {"capability":"secrets","source":"github","outcome":"not_present","status":"verified","next_action":"None; no secret values or required secret variables were found."},
-    {"capability":"cutover","source":"existing published site","outcome":"not_performed","status":"pending","next_action":"Keep the new preview separate; publishing or changing a custom domain was not requested."},
-    {"capability":"verification","source":"new Lovable preview","outcome":"pending","status":"pending","next_action":"Check the build, existing tests, and desktop/mobile header and quote interactions."}
+    {
+      "capability": "code",
+      "source": "github",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "The desktop homepage, glass scene and navigation now render in the preview; homepage tests pass."
+    },
+    {
+      "capability": "schema",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; the source is a static homepage with no application database."
+    },
+    {
+      "capability": "records",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; the source contains no stored application records."
+    },
+    {
+      "capability": "auth identities",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; no sign-in flow was found."
+    },
+    {
+      "capability": "authorization",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; there are no protected app data paths."
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "legacy Lovable CDN assets",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "All 11 existing image and video files were copied to this project's media storage and sample URLs returned their expected content types."
+    },
+    {
+      "capability": "external providers",
+      "source": "github homepage",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "WhatsApp quote, phone call, email and Facebook links remain in the page; the configured Google Fonts render in the preview."
+    },
+    {
+      "capability": "public endpoints",
+      "source": "github TanStack server entry",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "The homepage renders in the new preview."
+    },
+    {
+      "capability": "callbacks",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; there are no OAuth or external callback handlers."
+    },
+    {
+      "capability": "webhooks",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; the source defines no webhooks."
+    },
+    {
+      "capability": "schedules",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; the source defines no scheduled jobs."
+    },
+    {
+      "capability": "secrets",
+      "source": "github",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None; no application secret is needed for this static homepage."
+    },
+    {
+      "capability": "cutover",
+      "source": "existing published site and GitHub source",
+      "outcome": "not_performed",
+      "status": "pending",
+      "next_action": "Connect the existing loxolstudio/jmh GitHub repo to this Lovable project if the changes need to reach that source branch; the external repo and live domain were not changed."
+    },
+    {
+      "capability": "verification",
+      "source": "new Lovable preview",
+      "outcome": "verified",
+      "status": "verified",
+      "next_action": "Desktop header links, loaded 3D scenes, copied before/after photos, service selection, phone quote bar and target media URLs were checked; the tests and latest automatic build pass."
+    }
   ]
 }

@@ -75,22 +75,22 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
+    // Every content route still provides its own title, description and social card.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "JMH Crystal Clean" },
       {
         name: "description",
-        content: "Pure-water window, gutter and solar panel cleaning in Walsall.",
+        content:
+          "Pure-water window, gutter, conservatory and solar panel cleaning from Pelsall across Walsall and Cannock.",
       },
       { name: "author", content: "JMH Crystal Clean" },
       { property: "og:title", content: "JMH Crystal Clean" },
       {
         property: "og:description",
-        content: "Pure-water window, gutter and solar panel cleaning in Walsall.",
+        content:
+          "Pure-water window, gutter, conservatory and solar panel cleaning from Pelsall across Walsall and Cannock.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
