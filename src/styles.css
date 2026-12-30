@@ -39,6 +39,7 @@
   --color-night-raised: var(--night-raised);
   --color-on-night: var(--on-night);
   --color-on-night-soft: var(--on-night-soft);
+  --color-hero-mint: var(--hero-mint);
   --color-water: var(--water);
   --color-water-deep: var(--water-deep);
   --color-whatsapp: var(--whatsapp);
@@ -91,6 +92,7 @@
   /* JMH: midnight sapphire, alabaster, pure water. --whatsapp is only for WhatsApp quote buttons. */
   --night: oklch(0.1597 0.0276 262.5);
   --night-raised: oklch(0.2253 0.05 262.93);
+  --hero-mint: oklch(0.91 0.04 160);
   --on-night: oklch(0.9842 0.0034 247.86);
   --on-night-soft: oklch(0.7826 0.0354 253.75);
   --water: oklch(0.7148 0.1257 215.22);
@@ -99,7 +101,7 @@
   --hairline: oklch(0.9842 0.0034 247.86 / 16%);
   /* The sun that comes in once the glass is clean. Closing section only. */
   --sun: oklch(0.875 0.171 92);
-  --background: oklch(0.93 0.035 160);
+  --background: oklch(0.9842 0.0034 247.86);
   --foreground: oklch(0.1597 0.0276 262.5);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
@@ -137,6 +139,7 @@
   color-scheme: dark;
   --background: oklch(0.129 0.042 264.695);
   --foreground: oklch(0.984 0.003 247.858);
+  --hero-mint: oklch(0.91 0.04 160);
   --card: oklch(0.208 0.042 265.755);
   --card-foreground: oklch(0.984 0.003 247.858);
   --popover: var(--card);

@@ -30,7 +30,7 @@ export function Hero() {
 
   return (
     <section id="top" ref={section} className="relative h-[190svh] md:h-[230svh]">
-      <div className="sticky top-0 h-svh overflow-hidden bg-night">
+      <div className="sticky top-0 h-svh overflow-hidden bg-hero-mint">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-background"
@@ -43,7 +43,7 @@ export function Hero() {
             opacity: "calc(1 - var(--p, 0))",
             willChange: "opacity",
             background:
-              "radial-gradient(circle at 60% 28%, color-mix(in oklab, var(--water-deep) 38%, transparent), transparent 62%)",
+              "radial-gradient(circle at 60% 28%, color-mix(in oklab, var(--hero-mint) 45%, transparent), transparent 62%)",
           }}
         />
         {support?.webgl && (
@@ -67,14 +67,14 @@ export function Hero() {
         {support && !support.webgl && (
           <p
             aria-hidden
-            className="absolute inset-x-4 top-[18svh] font-display text-[17vw] leading-[0.86] font-extrabold text-on-night opacity-(--out)"
+            className="absolute inset-x-4 top-[18svh] font-display text-[17vw] leading-[0.86] font-extrabold text-foreground opacity-(--out)"
           >
             CRYSTAL <span className="block text-right">CLEAN</span>
           </p>
         )}
 
         <div
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end bg-linear-to-t from-night via-night/55 via-22% to-transparent to-48% px-5 pb-28 text-on-night md:px-12 md:pb-12"
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end bg-linear-to-t from-hero-mint via-hero-mint/75 via-22% to-transparent to-48% px-5 pb-28 text-foreground md:px-12 md:pb-12"
           style={{ opacity: "var(--out, 1)", willChange: "opacity" }}
         >
           <div className="mx-auto grid w-full max-w-[84rem] gap-4 md:grid-cols-[minmax(0,1fr)_24rem] md:items-end md:gap-12">
