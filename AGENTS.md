@@ -31,3 +31,4 @@ use the editor.
 
 ## Project decisions
 - Keep this as a single TanStack homepage composed from focused site sections; load the desktop React Three Fiber scenes lazily and only while they are near view. Why: preserve the scroll-led story without front-loading heavy 3D work on phones.
+- The interactive glass scenes use three.js with the `3d-game` skill. Before changing their rendering or performance, read that skill when available. Why: visual and frame-rate regressions in three.js scenes often have non-obvious causes.

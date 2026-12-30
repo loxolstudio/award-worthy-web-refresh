@@ -1,6 +1,5 @@
 import { lazy, Suspense, useCallback, useRef, useState } from "react";
 import { useNearScreen, useScrollFrame, useStageSupport } from "@/hooks/use-stage";
-import { PhoneGlass } from "@/scenes/PhoneGlass";
 import { WHATSAPP } from "@/lib/quote";
 import { cn } from "@/lib/utils";
 import { WhatsAppButton } from "./Marks";
@@ -55,24 +54,14 @@ export function Hero() {
               ready ? "opacity-100" : "opacity-0",
             )}
           >
-            {support.phone ? (
-              <PhoneGlass
+            <Suspense fallback={null}>
+              <HeroScene
                 progress={progress}
-                headline={headline}
                 still={support.still}
                 running={running}
                 onReady={onReady}
               />
-            ) : (
-              <Suspense fallback={null}>
-                <HeroScene
-                  progress={progress}
-                  still={support.still}
-                  running={running}
-                  onReady={onReady}
-                />
-              </Suspense>
-            )}
+            </Suspense>
           </div>
         )}
         {support && !support.webgl && (
