@@ -95,11 +95,6 @@ export function Hero() {
                 </WhatsAppButton>
                 {ready && <span className="text-sm text-on-night-soft">or wipe the glass</span>}
               </div>
-              {ready && (
-                <p className="mt-3 text-sm font-medium text-water md:hidden">
-                  Bit mucky, that glass. Give it a wipe.
-                </p>
-              )}
             </div>
           </div>
         </div>
