@@ -1,5 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
+import still0 from "@/assets/house-0.webp.asset.json";
 import { useNearScreen, useScrollFrame, useStageSupport } from "@/hooks/use-stage";
+import { resolveAssetUrl } from "@/lib/assets";
 import { cn } from "@/lib/utils";
 import { HouseFilm } from "./HouseFilm";
 
@@ -77,6 +79,16 @@ export function HouseTour() {
 
       <div className="lg:grid">
         <div className="sticky top-0 z-10 h-[50svh] bg-background lg:z-0 lg:col-start-1 lg:row-start-1 lg:h-svh">
+          <img
+            src={resolveAssetUrl(still0.url)}
+            alt=""
+            width={840}
+            height={720}
+            loading="eager"
+            fetchPriority="high"
+            aria-hidden
+            className="absolute inset-0 size-full object-cover landscape:object-contain md:object-contain"
+          />
           {support?.phone && wanted && (
             <div className="absolute inset-0 top-16 overflow-hidden">
               <HouseFilm step={step} still={support.still} />
