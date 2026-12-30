@@ -1,8 +1,5 @@
 import { lazy, Suspense, useCallback, useRef, useState } from "react";
-import afterPhone from "@/assets/bay-after-phone.webp.asset.json";
-import after from "@/assets/bay-after.webp.asset.json";
 import { useNearScreen, useScrollFrame, useStageSupport } from "@/hooks/use-stage";
-import { resolveAssetUrl } from "@/lib/assets";
 import { WHATSAPP } from "@/lib/quote";
 import { cn } from "@/lib/utils";
 import { WhatsAppButton } from "./Marks";
@@ -34,24 +31,14 @@ export function Hero() {
   return (
     <section id="top" ref={section} className="relative h-[190svh] md:h-[230svh]">
       <div className="sticky top-0 h-svh overflow-hidden bg-night">
-        <picture
-          aria-hidden
-          className={cn(
-            "pointer-events-none absolute inset-x-0 top-[7svh] bottom-[30svh] grid place-items-center px-5 transition-opacity duration-500",
-            ready && support?.webgl ? "opacity-0" : "opacity-100",
-          )}
-        >
-          <source media="(max-width: 767px)" srcSet={resolveAssetUrl(afterPhone.url)} />
-          <img
-            src={resolveAssetUrl(after.url)}
-            alt=""
-            width={1536}
-            height={1024}
-            loading="eager"
-            fetchPriority="high"
-            className="h-full max-w-full object-contain"
-          />
-        </picture>
+        {support?.webgl && !ready && (
+          <p
+            aria-hidden
+            className="absolute inset-x-4 top-[18svh] font-display text-[17vw] leading-[0.86] font-extrabold text-on-night opacity-(--out)"
+          >
+            CRYSTAL <span className="block text-right">CLEAN</span>
+          </p>
+        )}
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-background"
