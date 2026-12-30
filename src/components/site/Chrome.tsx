@@ -87,8 +87,8 @@ export function SiteHeader() {
     >
       <div
         className={cn(
-          "pointer-events-auto mx-auto flex items-center justify-between pr-2 pl-5 shadow-lg shadow-night/5 transition-[max-width,height,border-radius,background-color,color] duration-500 ease-out",
-          scrolled ? "h-12 max-w-[74rem] rounded-2xl" : "h-14 max-w-[88rem] rounded-full",
+          "pointer-events-auto mx-auto flex items-center justify-between rounded-xl pr-2 pl-5 shadow-lg shadow-night/5 transition-[max-width,height,border-radius,background-color,color] duration-500 ease-out",
+          scrolled ? "h-12 max-w-[74rem]" : "h-14 max-w-[88rem]",
           dark ? "glass-night text-on-night" : "glass-day text-foreground",
         )}
         data-scrolled={scrolled || undefined}
