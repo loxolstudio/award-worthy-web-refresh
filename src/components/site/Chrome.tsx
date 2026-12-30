@@ -46,10 +46,15 @@ function useScrollVisibility(keepDesktopVisible = false) {
 }
 
 export function SiteHeader() {
+  const [dark, setDark] = useState(true);
   const [scrolled, setScrolled] = useState(false);
   const [activeLink, setActiveLink] = useState("");
   const visible = useScrollVisibility(true);
   const read = useCallback(() => {
+    const hero = document.getElementById("top");
+    const box = hero?.getBoundingClientRect();
+    // the hero is night for its first two thirds, then daylight
+    setDark(box ? -box.top < (box.height - window.innerHeight) * 0.66 : false);
     setScrolled(window.scrollY > 24);
   }, []);
   useScrollFrame(read);
@@ -84,7 +89,7 @@ export function SiteHeader() {
         className={cn(
           "pointer-events-auto mx-auto flex items-center justify-between pr-2 pl-5 shadow-lg shadow-night/5 transition-[max-width,height,border-radius,background-color,color] duration-500 ease-out",
           scrolled ? "h-12 max-w-[74rem] rounded-2xl" : "h-14 max-w-[88rem] rounded-full",
-          "glass-day text-foreground",
+          dark ? "glass-night text-on-night" : "glass-day text-foreground",
         )}
         data-scrolled={scrolled || undefined}
       >

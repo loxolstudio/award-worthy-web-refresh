@@ -44,14 +44,14 @@ const backdropMaterial = () =>
       float hash(vec2 v) { return fract(sin(dot(v, vec2(12.9898, 78.233))) * 43758.5453); }
       void main() {
         vec2 q = (vUv - vec2(0.56, 0.62)) * vec2(aspect, 1.0);
-        vec3 night = vec3(0.82, 0.91, 0.85);
+        vec3 night = vec3(0.0275, 0.051, 0.098);
         float glow = exp(-dot(q, q) * 3.2);
-        night += vec3(0.08, 0.12, 0.09) * glow;
+        night += vec3(0.016, 0.105, 0.19) * glow;
         // two soft shafts, so the glass has something to bend at night
         float d = q.x * 0.86 + q.y * 0.5;
-        night += vec3(0.08, 0.12, 0.09) * (exp(-pow((d - 0.18) * 9.0, 2.0)) + 0.55 * exp(-pow((d + 0.32) * 15.0, 2.0))) * (0.35 + 0.65 * vUv.y);
-        vec3 sky = vec3(0.88, 0.93, 0.89);
-        vec3 day = vec3(0.9725, 0.9804, 0.9882);
+        night += vec3(0.02, 0.15, 0.2) * (exp(-pow((d - 0.18) * 9.0, 2.0)) + 0.55 * exp(-pow((d + 0.32) * 15.0, 2.0))) * (0.35 + 0.65 * vUv.y);
+        vec3 sky = vec3(0.67, 0.83, 0.73);
+        vec3 day = vec3(0.88, 0.94, 0.90);
         float t = clamp(p * 1.65 - vUv.y * 0.55 - 0.1, 0.0, 1.0);
         t = t * t * (3.0 - 2.0 * t);
         vec3 c = t < 0.5 ? mix(night, sky, t * 2.0) : mix(sky, day, t * 2.0 - 1.0);
