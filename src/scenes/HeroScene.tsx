@@ -50,9 +50,9 @@ const backdropMaterial = () =>
         // two soft shafts, so the glass has something to bend at night
         float d = q.x * 0.86 + q.y * 0.5;
         night += vec3(0.02, 0.15, 0.2) * (exp(-pow((d - 0.18) * 9.0, 2.0)) + 0.55 * exp(-pow((d + 0.32) * 15.0, 2.0))) * (0.35 + 0.65 * vUv.y);
-        vec3 sky = vec3(0.67, 0.83, 0.73);
-        vec3 day = vec3(0.88, 0.94, 0.90);
-        float t = clamp(p * 1.65 - vUv.y * 0.55 - 0.1, 0.0, 1.0);
+        vec3 sky = vec3(0.36, 0.71, 0.84);
+        vec3 day = vec3(0.9725, 0.9804, 0.9882);
+        float t = clamp(p * 2.15 - vUv.y * 0.95 - 0.1, 0.0, 1.0);
         t = t * t * (3.0 - 2.0 * t);
         vec3 c = t < 0.5 ? mix(night, sky, t * 2.0) : mix(sky, day, t * 2.0 - 1.0);
         c += (hash(gl_FragCoord.xy) - 0.5) * 0.012 * (1.0 - t);
